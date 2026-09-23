@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c32509e1b915b0a3df778a61",
+  "owner": "qpykbskbt",
+  "repo": "page-65199897d834989466c62fc8",
+  "title": "机场平台",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "65199897d834989466c62fc8",
+      "a": "机场平台",
+      "b": "机场官网线路发布页",
+      "entity": "机场平台",
+      "brand": "机场平台",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "bb0b51978d310bf73a26bbacc5e9c5d0d32b500e003a1e1341cd42e748890373",
+      "content": {
+        "primary_entity": "机场平台",
+        "keyword1": "机场平台",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，并查阅对应订阅导入说明。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐并完成订阅配置，即可开始使用。",
+          "AI_CLOSING_TITLE": "开始选择",
+          "AI_DESCRIPTION": "，围绕设备数量、月流量和订阅周期划分基础版、旗舰版与团队版。基础版适合三台以内设备日常使用，旗舰版适合五台设备与流媒体、游戏需求，团队版适合二十台设备的高带宽场景。按年付可节省两个月费用。",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB、3台设备；旗舰版每月300GB、5台设备；团队版每月1000GB、20台设备。按设备数量与流量需求选择即可。",
+          "AI_FAQ_ANSWER_2": "支持按设备系统选择客户端，如手机、电脑与路由器等。每款客户端的订阅导入方式不同，请查阅对应客户端的使用说明。",
+          "AI_FAQ_ANSWER_3": "年付价格为月付的十个月，相当于节省两个月费用。长期使用选年付更划算，短期体验选月付更灵活。",
+          "AI_FAQ_ANSWER_4": "在客户端中新建订阅，粘贴订阅链接后更新节点列表，再选择节点连接。具体步骤以对应客户端文档为准。",
+          "AI_FAQ_ANSWER_5": "设备数量按同时在线计算。基础版3台、旗舰版5台、团队版20台。超出后可升级套餐或先在部分设备退出连接。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版怎么选？",
+          "AI_FAQ_QUESTION_2": "客户端支持哪些设备系统？",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_4": "订阅链接如何导入客户端？",
+          "AI_FAQ_QUESTION_5": "设备数量超限怎么办？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "围绕设备数量、流量额度与订阅周期，对比三档套餐。",
+          "AI_FEATURES_TITLE": "套餐与配置",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB、3台设备；旗舰版每月300GB、5台设备；团队版每月1000GB、20台设备。",
+          "AI_FEATURE_TEXT_2": "旗舰版含IPLC专线游戏加速优化与全节点原生流媒体解锁，团队版提供VIP专属高带宽节点。",
+          "AI_FEATURE_TEXT_3": "月付可按月调整，年付仅需十个月费用。长期使用选年付，短期体验选月付。",
+          "AI_FEATURE_TITLE_1": "流量与设备",
+          "AI_FEATURE_TITLE_2": "线路与解锁",
+          "AI_FEATURE_TITLE_3": "付费周期",
+          "AI_GUIDE_INTRO": "从选套餐到完成客户端订阅配置的三个步骤。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "机场平台提供基础版、旗舰版和团队版三档套餐，按设备数量、月流量和订阅周期区分。旗舰版含IPLC专线游戏加速优化，团队版提供VIP专属高带宽节点，按年付可节省两个月费用。",
+          "AI_HERO_SUBTITLE": "三档套餐适配不同设备与流量",
+          "AI_HIGHLIGHT_1": "三档套餐按设备与流量区分",
+          "AI_HIGHLIGHT_2": "旗舰版含IPLC专线加速",
+          "AI_HIGHLIGHT_3": "年付仅需十个月费用",
+          "AI_PLANS_INTRO": "基础版每月100GB适合3台以内设备；旗舰版每月300GB适合5台设备与流媒体、游戏需求；团队版每月1000GB适合20台设备的高带宽场景。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，从基础版、旗舰版和团队版中选择合适套餐。",
+          "AI_STEP_TEXT_2": "确认设备系统与套餐设备数量上限，查看对应客户端的使用说明。",
+          "AI_STEP_TEXT_3": "在客户端中新建订阅并粘贴订阅链接，更新节点后选择节点连接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "机场平台套餐一览"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "filemakershanghai.cn",
+    "host": "filemakershanghai.cn"
+  },
+  "file_hashes": {
+    "index.html": "35aaaccaa7fcabbc881687f3060013bf121987d862b2efa869ca87f0c3258096",
+    "sitemap.xml": "ac68250cc58f534e99f369391cf224a902ec55d56f23c34adc9751863a750fd8",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "b12c1e73e4347e600b3f03e18a9703046c3874ac0b2ff80891939312477d46e1",
+    "robots.txt": "5e1a94b26ca1bdc0230786b48952044d26e97731ddde32ba906faed69e04ae83",
+    "9c6b403b85751ebbda86e8d10dcbc5f4.txt": "a29409d76e7146e01ca824e8182d53305f6b640df9e77b06fed946f0c48b3fb2"
+  },
+  "revision": "de10c3d9af73d70b58a6e9d78e0545fccc4b0e56d5a237ba0bd1739a4b79f3d3"
+}
